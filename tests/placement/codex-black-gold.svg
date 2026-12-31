@@ -1,0 +1,75 @@
+<svg data-eyes-y="-14" data-nose-y="-19" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 554 554">
+<defs>
+<linearGradient id="black" x2=".9" y2=".45"><stop stop-color="#151422"/><stop offset=".54" stop-color="#333244"/><stop offset="1" stop-color="#171623"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#c58b47"/><stop offset=".47" stop-color="#fff1a7"/><stop offset="1" stop-color="#dea553"/></linearGradient>
+<g id="pin"><circle r="9" fill="url(#gold)"/><path fill="#704833" d="M0 -7L5 0L0 7L-5 0Z"/><path fill="white" d="M-1 -6L1 -2L-2 1L-3 -2Z"/></g>
+<path id="glint" fill="#fff4cd" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+<pattern id="net" width="22" height="24" patternUnits="userSpaceOnUse"><path d="M11 0L22 12L11 24L0 12Z" fill="none" stroke="#191927" stroke-width="1.4"/></pattern>
+<pattern id="lace" width="30" height="35" patternUnits="userSpaceOnUse"><path d="M15 0L30 17L15 35L0 17Z" stroke="#fffdf2" stroke-width="1.3" fill="none"/><path fill="#fffdf2" d="M15 18Q4 7 15 6Q26 7 15 18Q26 7 26 18Q26 29 15 18Q26 29 15 30Q4 29 15 18Q4 29 4 18Q4 7 15 18"/></pattern>
+<path id="train" d="M418 245Q454 322 403 431Q399 448 383 439Q372 449 361 437Q342 442 347 425Q380 343 412 238Z"/>
+<path id="veil" d="M156 99Q117 112 44 121Q23 128 35 144Q22 161 36 172Q29 194 53 192Q76 177 172 113Z"/>
+<g id="boot">
+<path fill="url(#black)" d="M-34 0Q-44 -15 -25 -17L29 -17Q45 -13 35 3L33 36Q46 65 24 65H-38Q-58 64 -47 46Q-44 41 -31 36Z"/>
+<path stroke="#0d0c17" stroke-width="9" stroke-linecap="round" d="M-45 56Q-25 61 32 56"/>
+<path stroke="#555364" stroke-width="4" fill="none" stroke-linecap="round" d="M-39 47Q-33 41 -23 42M-30 -6Q-4 0 31 -6"/>
+<path stroke="#e1c394" fill="none" stroke-linejoin="round" stroke-width="3.5" d="M-18 1L8 17L-18 33M8 1L-18 17L8 33M-31 35Q1 41 32 35"/>
+</g>
+<g id="puff">
+<path fill="url(#black)" d="M-34 58Q-57 39 -47 14Q-39 -11 -6 -8Q41 -14 48 21Q53 44 34 58L34 83Q19 96 6 88Q-10 99 -23 88Q-46 91 -34 58"/>
+<path fill="#48465b" d="M-39 29Q-42 9 -24 5Q-35 16 -39 29M17 52Q34 34 31 14Q47 38 17 52"/>
+<path fill="#11111e" d="M-34 48Q0 59 34 48L39 67Q35 80 21 74Q9 83 0 76Q-11 83 -21 74Q-37 78 -39 67Z"/>
+<path stroke="url(#gold)" stroke-width="5" fill="none" d="M-34 49Q0 60 34 49"/>
+<path stroke="#efe6c4" stroke-width="7" stroke-linecap="round" stroke-dasharray=".1 8" fill="none" d="M-33 58Q0 69 34 58"/>
+</g>
+</defs>
+<!-- coat -->
+<use xlink:href="#boot" transform="translate(337 405) scale(.94)"/>
+<use xlink:href="#boot" transform="translate(439 407)"/>
+<g id="lower-garment"><path fill="url(#black)" d="M404 90Q468 97 498 165Q539 233 501 302L485 360Q467 410 344 405C408 305 430 174 404 90"/>
+<path fill="none" stroke="#e5cba0" stroke-width="11" stroke-linecap="round" stroke-dasharray="1 10" d="M353 401Q464 409 484 359"/>
+<g id="waistband"><path fill="#14131f" d="M402 90Q418 90 428 96C457 231 408 356 368 405L339 407C406 303 429 167 402 90"/></g>
+<path fill="none" stroke="#c79958" stroke-width="3" d="M425 96Q457 211 393 355M427 153Q476 251 516 220"/>
+<use xlink:href="#pin" x="429" y="160"/>
+<path fill="none" stroke="#edd09a" stroke-width="3" d="M471 218L462 288"/>
+<path fill="#edd09a" d="M468 250Q455 246 456 233Q467 236 468 250M468 250Q480 247 483 237Q469 237 468 250M465 268Q452 264 453 251Q464 254 465 268M465 268Q478 265 481 254Q466 255 465 268M463 273L469 285L460 295L455 284Z"/></g>
+<g id="drape"><use xlink:href="#train" fill="#ebe9db" opacity=".89"/>
+<use xlink:href="#train" fill="url(#lace)"/>
+<path d="M407 260Q418 343 375 430Q404 347 407 260" fill="#b3afaa"/></g>
+<path fill="#292737" stroke="#d6b577" stroke-width="3" d="M421 191Q463 232 445 249Q454 274 436 278Q432 300 409 286L387 280Q407 251 421 191"/>
+<use xlink:href="#pin" x="417" y="242"/>
+<g id="bodice"><path fill="url(#black)" d="M24 278Q34 381 144 378Q253 385 313 278Q365 193 310 85Q350 79 383 87C410 196 379 343 315 421Q228 463 100 427Q-12 385 24 278Z"/>
+<path stroke="#f9deb0" stroke-width="4" fill="none" d="M381 89C408 199 376 338 313 418"/></g>
+<g id="neckline"><path fill="#f5eed8" d="M24 277C40 380 139 388 211 367Q303 341 332 229Q334 274 313 294Q313 311 295 318Q297 337 275 342Q271 361 253 361Q246 378 225 376Q215 395 194 386Q181 404 165 393Q143 410 128 392Q105 401 96 385Q75 390 68 372Q44 373 44 353Q14 337 24 277"/>
+<path fill="none" stroke="#cda869" stroke-width="4" d="M26 298C65 421 287 404 329 255"/>
+<path fill="#161521" d="M308 84Q380 197 283 319L349 301Q399 183 350 84Z"/>
+<path fill="none" stroke="#f6da92" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 7" d="M283 319L349 301Q399 183 350 84"/></g>
+<path fill="none" stroke="url(#gold)" stroke-width="4" d="M338 135L384 128M346 182L390 178M339 232L385 229M309 327L359 337M296 361L344 372"/>
+<path fill="none" stroke="#d2a968" stroke-width="2.7" d="M338 135Q369 169 384 128M346 182Q367 221 390 178M339 232Q363 272 385 229M309 327Q327 366 359 337M296 361Q309 397 344 372"/>
+<use xlink:href="#pin" transform="translate(338 135) scale(.7)"/>
+<use xlink:href="#pin" transform="translate(384 128) scale(.7)"/>
+<use xlink:href="#pin" transform="translate(346 182) scale(.7)"/>
+<use xlink:href="#pin" transform="translate(390 178) scale(.7)"/>
+<use xlink:href="#pin" transform="translate(339 232) scale(.7)"/>
+<use xlink:href="#pin" transform="translate(385 229) scale(.7)"/>
+<use xlink:href="#pin" transform="translate(309 327) scale(.7)"/>
+<use xlink:href="#pin" transform="translate(359 337) scale(.7)"/>
+<use xlink:href="#pin" transform="translate(296 361) scale(.7)"/>
+<use xlink:href="#pin" transform="translate(344 372) scale(.7)"/>
+<g id="sleeve-far"><use xlink:href="#puff" transform="translate(115 394) rotate(-4) scale(.94)"/></g>
+<g id="sleeve-near"><use xlink:href="#puff" transform="translate(240 392) rotate(4) scale(1.1)"/></g>
+<path fill="#151321" stroke="#524858" stroke-width="2.5" d="M161 382Q121 346 120 378Q112 419 154 397L143 430L162 421L176 398Q219 420 210 378Q203 349 170 382Z"/>
+<path fill="#656074" d="M133 376L157 389Q136 386 133 376M196 374L175 387Q197 384 196 374"/>
+<use xlink:href="#pin" transform="translate(165 388) scale(1.36)"/>
+<!-- head -->
+<g id="headwear"><use xlink:href="#veil" fill="#211b33" opacity=".32"/>
+<use xlink:href="#veil" fill="url(#net)" opacity=".65"/>
+<g transform="translate(192 108) rotate(-22)">
+<ellipse rx="78" ry="16" fill="#151423"/>
+<path fill="url(#black)" d="M-52 0L-52 -25C-49 -71 44 -73 50 -27L52 0Q-5 14 -52 0"/>
+<path fill="url(#gold)" d="M-52 -21Q-7 -13 51 -22L52 -6Q6 3 -52 -6Z"/>
+<path fill="#171424" d="M-6 -12Q-39 -39 -36 -13Q-37 9 -7 -6Q21 8 22 -14Q23 -34 -6 -12"/>
+<use xlink:href="#pin" x="-7" y="-12"/>
+<use xlink:href="#glint" x="37" y="-21"/>
+<path fill="#555269" d="M-38 -31Q-29 -52 8 -51Q-20 -45 -38 -31"/>
+</g></g>
+</svg>

@@ -1,0 +1,93 @@
+<svg data-eyes-y="-21" data-nose-y="-28" xmlns="http://www.w3.org/2000/svg" viewBox="-55 -100 664 664" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+  <linearGradient id="silk" x2=".8" y2="1">
+    <stop stop-color="#fffaff"/><stop offset=".48" stop-color="#e8d9ff"/><stop offset="1" stop-color="#c0a4ed"/>
+  </linearGradient>
+  <linearGradient id="satin" x2="1" y2=".3">
+    <stop stop-color="#8764bf"/><stop offset=".4" stop-color="#cca8f7"/><stop offset=".68" stop-color="#9d91ec"/><stop offset="1" stop-color="#7655b2"/>
+  </linearGradient>
+  <linearGradient id="sequin" x2=".9" y2="1">
+    <stop stop-color="#fffafd"/><stop offset=".55" stop-color="#ffeaf4"/><stop offset="1" stop-color="#f6d3ea"/>
+  </linearGradient>
+  <path id="shine" fill="white" d="M0 -9Q1 -1 7 0Q1 1 0 9Q-1 1 -7 0Q-1 -1 0 -9"/>
+  <g id="ribbon">
+    <path fill="#9274d5" d="M-6 1L-29 37L-14 34L-9 43L4 7L16 42L24 31L36 32L8 -3Z"/>
+    <path fill="url(#satin)" stroke="#815ebc" stroke-width="2.5" d="M0 -6Q-42 -42 -43 -17Q-50 20 -34 20Q-18 18 0 7Q43 29 44 12Q45 -27 34 -25Q20 -24 0 -6Z"/>
+    <path fill="#e9dcff" d="M-35 -14Q-19 -12 -7 0Q-25 -3 -35 -14M35 -14Q29 -5 6 1Q19 -11 35 -14"/>
+    <circle r="12" fill="#fffaff"/><path fill="#916cce" d="M0 -10L9 -1L0 10L-9 -1Z"/><circle cx="-2" cy="-3" r="3" fill="white"/>
+  </g>
+  <g id="sneaker">
+    <path fill="#ffffff" stroke="#c3aee3" stroke-width="3" stroke-linejoin="round" d="M20 2Q52 12 88 0Q97 14 96 34L3 34Q-1 14 20 2Z"/>
+    <path fill="#ece2fa" d="M66 8Q80 6 88 2Q95 15 94 32H76Q78 16 66 8Z"/>
+    <path fill="none" stroke="#c3aee3" stroke-width="3" stroke-linecap="round" d="M8 25Q20 15 31 33M33 12L45 18M42 10L52 15"/>
+    <path fill="#f7f1ff" stroke="#c3aee3" stroke-width="3" stroke-linejoin="round" d="M1 33H97Q101 34 100 40Q99 48 91 48H9Q0 48 -1 40Q-2 34 1 33Z"/>
+    <path fill="#ffffff" stroke="#b79ddd" stroke-width="2.4" stroke-linejoin="round" d="M30 7Q17 -5 15 4Q14 13 30 7Q43 17 45 8Q44 -2 30 7Z"/>
+  </g>
+</defs>
+<!-- coat -->
+<g id="sock-far">
+  <path fill="#f4edfc" stroke="#cdbbe8" stroke-width="2.5" d="M304 392L305 440Q306 460 337 460Q369 459 370 438L370 384Z"/>
+  <use xlink:href="#sneaker" transform="translate(289 431) scale(.88)"/>
+</g>
+<g id="sock-near">
+  <path fill="#fffdff" stroke="#cdbbe8" stroke-width="2.5" d="M404 390L403 438Q405 462 438 462Q472 461 474 437L479 380Z"/>
+  <path fill="none" stroke="#dccdf1" stroke-width="2.4" stroke-linecap="round" d="M412 414L422 426L432 414L442 426L452 414L462 426L470 416M412 432L422 420L432 432L442 420L452 432L462 420L469 430"/>
+  <use xlink:href="#sneaker" transform="translate(384 433)"/>
+</g>
+<g id="bodice">
+  <g id="shoulder-far">
+    <path id="far-panel" fill="#d6bdf5" d="M30 265C8 282 5 323 15 348C5 376 25 414 81 426L126 379Q37 351 30 265Z"/>
+    <path fill="#fffaff" d="M30 265Q13 275 19 294Q6 307 19 321Q8 340 26 352Q23 371 49 377L76 361Q26 318 30 265Z"/>
+    <path fill="#c9acf1" d="M30 265Q9 322 56 358Q22 322 30 265"/>
+    <path fill="#fffaff" d="M23 385Q15 370 23 355Q22 372 35 394Z"/>
+  </g>
+  <path fill="url(#silk)" d="M60 362Q166 395 262 318Q352 227 295 85Q349 81 391 92Q439 269 314 417Q191 473 81 417Z"/>
+  <path fill="#fffaff" d="M84 380L138 436Q181 447 220 440L262 350Z"/>
+  <path fill="#fffaff" d="M295 85C338 156 320 268 267 327Q312 333 311 304Q348 302 340 266Q378 256 361 223Q389 196 363 171Q377 136 349 127Q353 88 295 85"/>
+  <path fill="#c9acf1" d="M311 85Q394 227 274 326Q361 242 311 85"/>
+</g>
+<g id="lower-garment">
+  <path fill="#af99da" d="M379 94Q506 152 527 342Q491 416 305 417Q410 275 379 94Z"/>
+  <path fill="url(#silk)" d="M382 89Q450 83 482 143Q520 163 519 205Q546 230 533 258Q550 293 534 315Q550 353 523 364Q520 396 488 393Q470 420 441 407Q414 427 387 410Q350 435 323 412L313 397Q412 266 382 89Z"/>
+  <path fill="url(#satin)" d="M387 141Q475 160 519 205Q532 216 537 236Q474 191 387 166ZM387 211L534 315Q544 340 534 353L379 240ZM373 269L488 393Q472 417 453 410L364 306ZM353 318L387 410Q374 422 358 421L333 361Z"/>
+  <path fill="#fff" opacity=".75" d="M418 168Q488 190 524 222ZM425 251L530 326L532 340ZM405 319L476 393L464 404ZM356 359L379 410L370 414Z"/>
+  <path fill="#c7a9f2" d="M380 90Q469 100 484 176Q520 203 504 234Q523 270 501 292Q510 327 472 342Q469 382 427 372Q414 402 378 391Q343 424 312 397Q412 266 380 90Z"/>
+  <path fill="#ebd9ff" d="M380 90Q471 107 477 176Q511 205 496 234Q512 270 489 287Q498 324 459 332Q451 371 411 360Q391 393 367 378Q342 411 312 397Q412 266 380 90Z"/>
+  <path fill="url(#sequin)" stroke="#c98fe0" stroke-width="4" stroke-linejoin="round" d="M381 92Q440 96 464 164Q491 193 473 219Q492 255 467 269Q475 303 440 311Q432 347 396 334Q382 369 348 356L316 400Q412 266 381 92Z"/>
+  <path fill="#f3cfe6" d="M400 135Q426 179 473 219Q416 200 400 135M398 183L467 269Q423 250 398 183M391 232L440 311Q396 282 391 232M369 290L396 334L367 319Z"/>
+  <path fill="none" stroke="#f0a9d2" stroke-width="5" stroke-linecap="round" d="M424 142h.1M441 178h.1M418 205h.1M452 214h.1M432 262h.1M408 262h.1M452 282h.1M416 302h.1M388 312h.1M372 340h.1"/>
+  <use xlink:href="#shine" x="446" y="158"/><use xlink:href="#shine" x="449" y="243"/><use xlink:href="#shine" x="412" y="284"/><use xlink:href="#shine" x="466" y="385"/><use xlink:href="#shine" x="511" y="314"/>
+</g>
+<path id="waistband" fill="url(#satin)" d="M361 86Q378 86 391 90C433 218 385 354 316 417L286 426C362 331 401 209 361 86"/>
+<path fill="none" stroke="white" stroke-width="4.8" stroke-dasharray=".1 12" stroke-linecap="round" d="M377 94C414 219 374 341 301 419"/>
+<g id="sleeve-far">
+  <path id="far-puff" fill="url(#silk)" d="M79 443C32 420 42 370 85 364C147 357 182 399 159 445Q119 471 79 443"/>
+  <path fill="#fffaff" d="M78 416Q75 392 99 385Q82 402 78 416"/>
+  <path id="cuff-far" fill="url(#satin)" d="M82 432Q119 450 162 433L158 453Q124 467 86 452Z"/>
+  <path fill="none" stroke="white" stroke-width="3.5" stroke-dasharray=".1 9" stroke-linecap="round" d="M90 444Q117 457 154 445"/>
+</g>
+<g id="sleeve-near">
+  <path fill="url(#silk)" d="M197 453C163 422 185 375 219 368Q269 347 289 389Q310 426 276 451Q238 474 197 453Z"/>
+  <path fill="#fffaff" d="M198 415Q198 389 225 381Q205 397 198 415M246 436Q271 405 256 377Q286 402 246 436"/>
+  <path id="cuff-near" fill="url(#satin)" d="M194 440Q239 458 280 438L276 460Q238 476 198 460Z"/>
+  <path fill="none" stroke="white" stroke-width="3.5" stroke-dasharray=".1 9" stroke-linecap="round" d="M204 453Q239 466 271 452"/>
+</g>
+<g id="neckline">
+  <path id="frill" fill="#d9c3f7" d="M25 306C41 346 101 367 168 360Q245 348 293 296Q303 328 284 348Q284 376 260 386Q250 410 222 410Q200 428 168 416Q138 428 116 411Q86 413 72 390Q44 382 40 354Q18 338 25 306Z"/>
+  <path id="collar" fill="#fff" stroke="#d3bcf0" stroke-width="2.6" stroke-linejoin="round" d="M25 306C41 346 101 367 168 360L112 406Q44 380 25 306ZM168 360Q245 348 293 296Q286 366 226 405Z"/>
+  <use xlink:href="#ribbon" transform="translate(168 389) rotate(-5) scale(.84)"/>
+</g>
+<g id="blush" fill="#ff8fa8" opacity=".5">
+  <ellipse cx="59" cy="270" rx="14" ry="9" transform="rotate(12 59 270)"/>
+  <ellipse cx="238" cy="304" rx="19" ry="11" transform="rotate(8 238 304)"/>
+</g>
+<!-- head -->
+<g id="headwear">
+  <path fill="url(#silk)" stroke="#b79ddd" stroke-width="3" stroke-linejoin="round" d="M128 116C92 84 72 40 88 28C108 18 130 66 134 112ZM138 112C132 66 146 14 168 18C188 26 170 80 142 118Z"/>
+  <path fill="#c3a5ee" d="M121 98C102 78 88 48 94 40C104 38 118 66 121 98ZM143 96C142 66 154 34 164 32C172 40 160 72 143 96Z"/>
+  <path fill="url(#silk)" stroke="#bfa4e9" stroke-width="3" transform="translate(134 121) rotate(-28)" d="M-3 -4Q-52 -70 -55 -35Q-78 -32 -58 -9Q-70 18 -43 18Q-34 38 -3 9Q35 34 44 17Q73 17 56 -10Q73 -39 46 -36Q42 -62 -3 -4"/>
+  <use xlink:href="#ribbon" transform="translate(134 121) rotate(-28) scale(1.12)"/>
+  <use xlink:href="#shine" x="94" y="121"/>
+</g>
+<use xlink:href="#ribbon" transform="translate(268 176) rotate(24) scale(.56)"/>
+</svg>

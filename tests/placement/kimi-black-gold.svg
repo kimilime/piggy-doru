@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 554 554">
+<defs>
+  <linearGradient id="jacketBlack" gradientUnits="userSpaceOnUse" x1="180" y1="150" x2="390" y2="410">
+    <stop offset="0" stop-color="#24252d"/>
+    <stop offset="0.48" stop-color="#101116"/>
+    <stop offset="1" stop-color="#05060a"/>
+  </linearGradient>
+  <linearGradient id="goldBraid" gradientUnits="userSpaceOnUse" x1="250" y1="180" x2="420" y2="330">
+    <stop offset="0" stop-color="#fff0ad"/>
+    <stop offset="0.35" stop-color="#c7a34e"/>
+    <stop offset="0.7" stop-color="#f3d77d"/>
+    <stop offset="1" stop-color="#8d6a27"/>
+  </linearGradient>
+  <linearGradient id="ivoryLace" gradientUnits="userSpaceOnUse" x1="315" y1="320" x2="365" y2="520">
+    <stop offset="0" stop-color="#fffdf0" stop-opacity="0.96"/>
+    <stop offset="0.55" stop-color="#e9eee2" stop-opacity="0.82"/>
+    <stop offset="1" stop-color="#cfdccf" stop-opacity="0.9"/>
+  </linearGradient>
+  <linearGradient id="bootBlack" gradientUnits="userSpaceOnUse" x1="390" y1="365" x2="460" y2="465">
+    <stop offset="0" stop-color="#252832"/>
+    <stop offset="0.55" stop-color="#11131a"/>
+    <stop offset="1" stop-color="#05070b"/>
+  </linearGradient>
+  <pattern id="blackBrocade" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M17 3 C7 9 8 17 17 17 C26 17 27 9 17 3Z M17 17 C8 18 7 27 17 31 C27 27 26 18 17 17Z" fill="none" stroke="#5a5c68" stroke-width="1" opacity="0.22"/>
+    <circle cx="17" cy="17" r="2" fill="#777987" opacity="0.13"/>
+  </pattern>
+  <pattern id="laceFlowers" width="30" height="34" patternUnits="userSpaceOnUse">
+    <path d="M15 4 C8 0 5 8 10 12 C1 11 1 21 10 20 C5 28 14 31 17 23 C22 31 30 25 24 19 C33 15 27 7 21 12 C23 4 17 1 15 4Z" fill="none" stroke="#82988b" stroke-width="1.4" opacity="0.7"/>
+    <path d="M15 12 Q19 17 14 22 Q9 18 15 12Z M15 22 L15 34 M15 28 Q8 24 5 29 M15 30 Q22 24 27 28" fill="none" stroke="#9cab9d" stroke-width="1.2" opacity="0.75"/>
+    <circle cx="15" cy="17" r="2.4" fill="#c4b77e" opacity="0.7"/>
+  </pattern>
+  <pattern id="cuffLace" width="18" height="16" patternUnits="userSpaceOnUse">
+    <path d="M0 8 Q4 0 9 8 Q14 16 18 8 M0 14 Q4 6 9 14 Q14 22 18 14" fill="none" stroke="#a59363" stroke-width="1.2" opacity="0.75"/>
+    <circle cx="9" cy="7" r="2" fill="#d9cba0"/>
+  </pattern>
+</defs>
+<!-- coat -->
+  <g id="sock-far">
+    <path d="M309 389 Q336 402 367 385 L364 430 Q361 449 340 450 Q316 450 309 434Z" fill="url(#bootBlack)"/>
+    <path d="M313 402 Q334 414 360 402 M312 416 Q337 428 361 414" fill="none" stroke="#3b3e48" stroke-width="3" opacity="0.7"/>
+    <path d="M309 425 Q337 439 364 426 L358 450 Q337 464 309 449Z" fill="#0b0d13"/>
+    <path d="M309 445 Q334 459 359 446 L358 455 Q334 468 309 454Z" fill="#040509"/>
+    <path d="M318 438 Q337 446 355 437" fill="none" stroke="#a88e55" stroke-width="2"/>
+  </g>
+  <g id="sock-near">
+    <path d="M397 361 C419 374 450 377 477 358 L472 414 C470 434 459 446 440 447 C421 447 407 437 405 420Z" fill="url(#bootBlack)"/>
+    <path d="M404 379 Q434 392 470 376 M407 398 Q438 407 469 395 M409 417 Q438 428 466 415" fill="none" stroke="#41444f" stroke-width="3" opacity="0.72"/>
+    <path d="M405 414 C425 425 451 428 471 414 L468 449 C447 476 417 460 407 444Z" fill="#0b0d13"/>
+    <path d="M410 443 Q438 464 468 445 L468 454 Q444 477 419 462Z" fill="#040509"/>
+    <path d="M414 437 Q440 451 466 436" fill="none" stroke="#c2a664" stroke-width="2.5"/>
+    <path d="M423 382 L453 393 L426 404 L452 416 L430 430 M451 381 L425 392 L451 404 L428 416 L451 426" fill="none" stroke="#c6c5bd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M421 379 L455 379 M428 432 L454 432" fill="none" stroke="#8c805c" stroke-width="2"/>
+  </g>
+  <g id="sleeve-far">
+    <path d="M103 363 C118 351 143 356 157 374 L156 423 C151 441 149 458 150 477 L98 477 C96 454 91 437 87 418 C80 396 85 376 103 363Z" fill="url(#jacketBlack)"/>
+    <path d="M103 363 C118 351 143 356 157 374 L156 423 C151 441 149 458 150 477 L98 477 C96 454 91 437 87 418 C80 396 85 376 103 363Z" fill="url(#blackBrocade)"/>
+    <path d="M95 391 Q120 405 154 392 M96 429 Q122 440 151 428" fill="none" stroke="#3f414c" stroke-width="3" opacity="0.75"/>
+    <path d="M98 461 Q124 471 150 460 L150 480 Q142 477 137 483 Q130 477 124 483 Q117 477 111 482 Q104 476 98 480Z" fill="#eee9d5"/>
+    <path d="M98 461 Q124 471 150 460 L150 480 Q142 477 137 483 Q130 477 124 483 Q117 477 111 482 Q104 476 98 480Z" fill="url(#cuffLace)"/>
+    <path d="M99 460 Q124 469 150 459" fill="none" stroke="url(#goldBraid)" stroke-width="3"/>
+  </g>
+<g id="bodice">  <path d="M148 374 C185 365 218 346 241 318 C254 279 249 232 269 188 C286 151 325 131 364 134 C396 137 418 158 429 187 L412 241 C399 279 374 316 337 342 L329 379 C283 409 213 422 157 405Z" fill="url(#jacketBlack)" stroke="#08090d" stroke-width="3"/>
+  <path d="M148 374 C185 365 218 346 241 318 C254 279 249 232 269 188 C286 151 325 131 364 134 C396 137 418 158 429 187 L412 241 C399 279 374 316 337 342 L329 379 C283 409 213 422 157 405Z" fill="url(#blackBrocade)"/>
+  <path d="M157 405 C213 422 283 409 329 379 L337 342 C374 316 399 279 412 241 L429 187" fill="none" stroke="#090a0e" stroke-width="8"/>
+  <path d="M157 401 C213 418 280 405 325 376 L333 339 C370 313 395 277 408 239 L425 187" fill="none" stroke="url(#goldBraid)" stroke-width="3.5"/>
+  <path d="M269 188 C300 157 352 150 394 169 L379 255 C359 295 322 328 278 347 C263 303 258 237 269 188Z" fill="#15161c" stroke="#8d7b4e" stroke-width="2"/>
+  <path d="M277 190 C307 166 350 161 385 175" fill="none" stroke="#c8c4b6" stroke-width="3"/>
+  <path d="M281 215 Q319 229 367 207 M276 251 Q317 266 360 244 M273 290 Q307 303 345 283" fill="none" stroke="#7d612b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M281 214 Q319 228 367 206 M276 250 Q317 265 360 243 M273 289 Q307 302 345 282" fill="none" stroke="url(#goldBraid)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M287 224 Q320 251 356 220 M283 260 Q315 286 351 257 M279 299 Q307 323 337 296" fill="none" stroke="#c8ab62" stroke-width="2.2" stroke-dasharray="2 3" stroke-linecap="round"/>
+  <g fill="#e9d794" stroke="#7e642d" stroke-width="1.5">
+    <circle cx="281" cy="214" r="5"/><circle cx="367" cy="206" r="5"/>
+    <circle cx="276" cy="250" r="5"/><circle cx="360" cy="243" r="5"/>
+    <circle cx="273" cy="289" r="5"/><circle cx="345" cy="282" r="5"/>
+  </g>
+  <path d="M268 207 C250 218 252 236 265 242 C246 248 248 267 264 270 C246 282 251 301 268 301 C252 313 260 331 278 328" fill="none" stroke="#c8c9c2" stroke-width="3"/>
+  <path d="M266 215 Q248 207 251 226 Q264 230 266 215Z M261 248 Q242 241 248 260 Q261 263 261 248Z M263 279 Q245 274 250 292 Q264 295 263 279Z M269 309 Q251 305 257 322 Q270 324 269 309Z" fill="#bfc3bc" opacity="0.9"/>
+  <path d="M270 228 Q284 217 288 231 Q280 243 270 228Z M267 263 Q283 252 287 267 Q278 278 267 263Z M271 297 Q286 286 291 300 Q282 312 271 297Z" fill="#d2b75f"/>
+  <g fill="#f4dc84" stroke="#8a6b2c" stroke-width="1">
+    <circle cx="263" cy="240" r="4"/><circle cx="266" cy="273" r="4"/><circle cx="273" cy="306" r="4"/>
+  </g></g>
+<g id="neckline">  <path d="M292 158 Q328 137 365 143 L374 159 Q334 153 301 174Z" fill="#24252b" stroke="#c4bd9e" stroke-width="3"/>
+  <path d="M302 166 L299 181 M312 162 L310 178 M323 159 L322 175 M335 157 L335 173 M347 157 L349 171 M359 158 L362 169" stroke="#d1b968" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M292 158 Q280 190 294 211 Q306 225 300 244" fill="none" stroke="#c7b273" stroke-width="2.2" stroke-dasharray="2 3"/></g>
+  <g id="sleeve-near">
+    <path d="M223 360 C245 349 268 360 278 383 C286 406 278 427 269 443 L266 481 L207 481 L204 441 C194 416 196 383 223 360Z" fill="url(#jacketBlack)"/>
+    <path d="M223 360 C245 349 268 360 278 383 C286 406 278 427 269 443 L266 481 L207 481 L204 441 C194 416 196 383 223 360Z" fill="url(#blackBrocade)"/>
+    <path d="M207 385 Q235 400 276 386 M204 420 Q236 435 273 418 M210 447 Q237 455 267 445" fill="none" stroke="#444751" stroke-width="3" opacity="0.78"/>
+    <path d="M207 464 Q236 475 267 463 L266 486 Q259 480 253 487 Q246 480 239 488 Q232 480 225 487 Q217 480 208 485Z" fill="#f0ead7"/>
+    <path d="M207 464 Q236 475 267 463 L266 486 Q259 480 253 487 Q246 480 239 488 Q232 480 225 487 Q217 480 208 485Z" fill="url(#cuffLace)"/>
+    <path d="M207 462 Q237 473 267 461" fill="none" stroke="url(#goldBraid)" stroke-width="3.5"/>
+    <path d="M211 371 Q235 356 260 367" fill="none" stroke="#c8b56f" stroke-width="3"/>
+  </g>
+<g id="lower-garment">  <path d="M356 257 C391 235 442 237 480 262 L480 342 C466 369 444 383 417 382 L402 364 C387 379 365 383 344 369 L334 347 L339 290Z" fill="url(#jacketBlack)" stroke="#090a0e" stroke-width="3"/>
+  <path d="M356 257 C391 235 442 237 480 262 L480 342 C466 369 444 383 417 382 L402 364 C387 379 365 383 344 369 L334 347 L339 290Z" fill="url(#blackBrocade)"/>
+<g id="waistband">  <path d="M356 257 C395 241 439 243 477 264 L472 283 C434 264 391 263 347 279Z" fill="#191a20" stroke="url(#goldBraid)" stroke-width="2.5"/></g>
+  <path d="M344 369 C365 383 387 379 402 364 L417 382 C444 383 466 369 480 342" fill="none" stroke="#d6c28e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M345 367 C365 378 385 375 401 360 L418 378 C443 379 463 366 476 344" fill="none" stroke="#f0e4bd" stroke-width="2.2" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <circle cx="397" cy="263" r="6" fill="#e5d8ab" stroke="#89703c" stroke-width="2"/>
+  <path d="M419 276 Q452 297 464 333 Q451 319 438 337" fill="none" stroke="#c6aa63" stroke-width="2.4" stroke-dasharray="2 3"/>
+  <path d="M439 293 L439 323 M439 299 Q429 292 428 301 Q434 307 439 299Z M439 309 Q450 301 451 311 Q445 317 439 309Z M439 318 Q430 313 430 322 Q435 327 439 318Z" fill="none" stroke="#d6bd77" stroke-width="2.4" stroke-linecap="round"/></g>
+<g id="drape">  <path d="M342 309 C357 314 372 320 386 331 C373 373 370 421 367 470 L359 514 Q351 522 343 516 Q335 525 327 516 Q317 519 306 502 C316 454 314 407 321 363Z" fill="url(#ivoryLace)" stroke="#f5f0dc" stroke-width="3"/>
+  <path d="M342 309 C357 314 372 320 386 331 C373 373 370 421 367 470 L359 514 Q351 522 343 516 Q335 525 327 516 Q317 519 306 502 C316 454 314 407 321 363Z" fill="url(#laceFlowers)"/>
+  <path d="M342 319 C333 375 329 440 327 505 M370 333 C355 389 353 455 348 511" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.55"/>
+  <path d="M337 306 Q359 304 386 328 L379 342 Q357 326 334 324Z" fill="#111217" stroke="url(#goldBraid)" stroke-width="2.5"/></g>
+  <path d="M160 360 Q185 373 214 357 L224 371 Q216 376 209 373 Q204 383 196 377 Q188 387 181 378 Q171 383 157 375Z" fill="#f1ecdd" stroke="#c7bfa5" stroke-width="1.5"/>
+  <path d="M164 369 Q190 382 217 367 L218 385 Q188 398 163 384Z" fill="#0c0d12" stroke="url(#goldBraid)" stroke-width="2"/>
+  <path d="M193 373 C186 365 177 374 184 381 C174 383 181 394 190 388 C194 399 205 392 201 384 C212 380 204 370 197 376 C198 369 194 368 193 373Z" fill="#d5b45c" stroke="#7e622d" stroke-width="1.5"/>
+  <circle cx="193" cy="382" r="3.5" fill="#f5e4a4"/>
+<!-- head -->
+<g id="headwear">  <g transform="rotate(14 329 112)">
+    <ellipse cx="327" cy="130" rx="61" ry="16" fill="#090a0e" stroke="#393a41" stroke-width="3"/>
+    <path d="M291 59 Q324 44 356 60 L350 117 Q323 132 294 116Z" fill="url(#jacketBlack)" stroke="#08090d" stroke-width="3"/>
+    <path d="M291 59 Q324 44 356 60 L350 117 Q323 132 294 116Z" fill="url(#blackBrocade)"/>
+    <ellipse cx="324" cy="59" rx="33" ry="12" fill="#24252c" stroke="#090a0e" stroke-width="3"/>
+    <path d="M293 91 Q323 105 353 92 L351 109 Q323 123 294 108Z" fill="url(#goldBraid)"/>
+    <path d="M298 96 Q323 107 348 97" fill="none" stroke="#fff0ad" stroke-width="2" opacity="0.8"/>
+    <path d="M306 97 C298 88 292 99 300 104 C291 108 300 116 306 108 C312 117 321 108 313 103 C320 96 310 89 306 97Z" fill="#f2d55f"/>
+    <circle cx="306" cy="103" r="3" fill="#9b7729"/>
+    <path d="M349 92 C360 78 374 83 368 96 C382 93 383 108 367 109 C371 123 356 124 353 110 C341 117 334 105 349 92Z" fill="#b9bdc0" stroke="#555a61" stroke-width="2"/>
+    <circle cx="358" cy="102" r="6" fill="#e2e4e2" stroke="#6e7072" stroke-width="2"/>
+    <path d="M361 109 Q374 127 363 143 M354 110 Q350 129 359 139" fill="none" stroke="#c7b273" stroke-width="2" stroke-dasharray="2 3"/>
+    <circle cx="363" cy="143" r="3.5" fill="#d8c582"/>
+  </g></g>
+</svg>

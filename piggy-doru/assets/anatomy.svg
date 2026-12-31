@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 554">
+<!-- Standard body coordinates for assets/piggy.svg. Reference curves and wearing zones, not garment outlines. -->
+<path id="neck-line" fill="none" stroke="#1c5fd6" d="M288 84C332 150 340 264 290 330C246 380 150 397 84 384C54 376 31 354 22 312"/>
+<path id="waist-line" fill="none" stroke="#c96a00" d="M363 81C418 172 408 328 328 409"/>
+<path id="zone-head" d="M288 84C332 150 340 264 290 330C246 380 150 397 84 384C54 376 31 354 22 312L-200 312L-200 -300L300 -300Z"/>
+<path id="zone-crown" d="M112 124Q134 140 210 104Q250 90 288 84L302 122Q216 128 140 176Z"/>
+<path id="zone-chest" d="M84 384C150 397 214 388 258 364L262 428Q176 446 90 415Z"/>
+<path id="zone-shoulder-far" d="M22 312C31 354 54 376 88 384L92 416C40 394 8 362 22 312Z"/>
+<path id="zone-shoulder-near" d="M258 364C282 346 300 322 308 292Q344 296 350 322C344 368 322 406 290 424L262 428Z"/>
+<path id="zone-hip" d="M363 81C418 172 408 328 328 409Q351 395 378 394.6C414 393 461 391 480 358Q489 320 501 295C529 237 506 173 468 131Q428 92 363 81Z"/>
+</svg>

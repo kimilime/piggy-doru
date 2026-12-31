@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -60 690 690">
+<!-- coat -->
+<g id="sock-far"><path fill="#4a505b"  d="M303 424H371V462H296V446Z"/></g><g id="sock-near"><path fill="#4a505b"  d="M402 424H476V466H393V448Z"/></g><g id="sleeve-far"><path fill="#868d99"  d="M84 388Q120 372 160 388L158 456H86Z"/></g><g id="sleeve-near"><path fill="#868d99"  d="M196 384Q238 366 280 384L276 462H200Z"/></g><g id="bodice"><path fill="#b9bec6"  d="M282 140H400L392 262H290Z"/></g><g id="neckline"><path fill="#dfe2e7"  d="M304 124H378V146H304Z"/></g><path fill="#4a505b"  d="M330 150H352V256H330Z"/><g id="lower-garment"><path fill="#868d99"  d="M290 270H394L404 372H350L342 330L332 372H278Z"/></g><g id="waistband"><path fill="#4a505b"  d="M288 256H394V276H288Z"/></g><g id="drape"><path fill="#dfe2e7"  d="M300 276H374L376 470H298Z"/></g>
+<!-- head -->
+<g id="headwear"><path fill="#4a505b"  d="M278 108H404V122H278ZM304 108L308 52H374L378 108Z"/></g>
+</svg>

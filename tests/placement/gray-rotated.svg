@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -60 690 690">
+<!-- coat -->
+<g id="sock-far"><path fill="#4a505b"  d="M303 424H371V462H296V446Z"/></g><g id="sock-near"><path fill="#4a505b"  d="M402 424H476V466H393V448Z"/></g><g id="lower-garment"><path fill="#868d99"  d="M363 81C446 84 512 134 530 238C540 332 520 392 472 414Q400 426 328 409C408 328 418 172 363 81Z"/></g><g id="bodice"><path fill="#b9bec6"  d="M288 84C332 150 340 264 290 330C246 380 150 397 84 384C54 376 31 354 22 312C2 356 20 398 90 418C168 446 250 446 328 409C408 328 418 172 363 81Q326 76 288 84Z"/></g><path fill="#868d99"  d="M214 338H348V380H214Z"/><path fill="#868d99"  d="M330 120H440V160H330Z"/><g id="neckline"><path fill="none" stroke="#dfe2e7" stroke-width="18" stroke-linecap="butt" d="M288 84C332 150 340 264 290 330C246 380 150 397 84 384C54 376 31 354 22 312"/></g><g id="waistband"><path fill="none" stroke="#4a505b" stroke-width="17" stroke-linecap="butt" d="M363 81C418 172 408 328 328 409"/></g><g id="drape"><path fill="#dfe2e7"  d="M400 224H566V262H400Z"/></g>
+<!-- head -->
+<g id="headwear"><path fill="#4a505b"  d="M60 128H74V262H60ZM60 158L8 162V228L60 232Z"/></g>
+</svg>
