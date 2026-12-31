@@ -11,7 +11,7 @@
 
 ## 安装
 
-1. 下载 [`deliverable/piggy-doru.zip`](deliverable/piggy-doru.zip) 并解压，得到 `piggy-doru` 文件夹。
+1. 下载最新的 [`piggy-doru.zip`](https://github.com/kimilime/piggy-doru/releases/latest/download/piggy-doru.zip) 并解压，得到 `piggy-doru` 文件夹。
 2. 把整个文件夹放进工具的 skills 目录。Claude Code 是 `~/.claude/skills/`，Windows 上是 `C:\Users\你的用户名\.claude\skills\`。其他工具请查它的说明。
 3. 在放好的文件夹里安装依赖：
 
@@ -69,7 +69,6 @@ node scripts/render.mjs 路径/design.svg still 输出目录/名字
 | 目录 | 内容 |
 | --- | --- |
 | `piggy-doru/` | skill 本体 |
-| `deliverable/` | 打包好的 skill，下载即用 |
 | `tests/` | 自动检查，`placement/` 里是用来回归的穿搭案例 |
 | `tools/` | 重新生成结构图、灰块示例和灰块测试案例 |
 
@@ -78,8 +77,11 @@ npm ci --prefix piggy-doru
 node tests/run.mjs
 ```
 
-改了 `assets/piggy.svg` 或 `assets/anatomy.svg` 后，运行 `node tools/figures.mjs` 更新参考图。改了 skill 后先提交，再重新打包：
+改了 `assets/piggy.svg` 或 `assets/anatomy.svg` 后，运行 `node tools/figures.mjs` 更新参考图。
+
+发布新版本时，先提交并推送，再打包并挂到新的 Release，把 `新版本号` 换成实际的号码：
 
 ```sh
-git archive --format=zip --output=deliverable/piggy-doru.zip HEAD piggy-doru
+git archive --format=zip --output=piggy-doru.zip HEAD piggy-doru
+gh release create 新版本号 piggy-doru.zip
 ```
